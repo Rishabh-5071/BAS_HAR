@@ -1,0 +1,67 @@
+{"timestamp": "2026-08-28 01:03:59", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:04:31", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:04:51", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:04:51", "event": "ALERT: out-of-order step - yellow box removed before pink box."}
+{"timestamp": "2026-08-28 01:05:01", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:05:08", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:05:14", "event": "ALERT: skipped step - both boxes removed without confirming pink box first."}
+{"timestamp": "2026-08-28 01:05:23", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:05:26", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:05:30", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 01:05:34", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-28 01:08:01", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:08:18", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:08:25", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:08:27", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:09:46", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:10:02", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:10:03", "event": "ALERT: skipped step - both boxes removed without confirming pink box first."}
+{"timestamp": "2026-08-28 01:10:09", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:10:29", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:10:34", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 01:10:48", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-28 01:10:53", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:10:57", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:10:59", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 01:11:01", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-28 01:11:06", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:11:39", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:11:42", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 01:11:43", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-28 01:11:47", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:12:05", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:12:22", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:12:30", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 01:13:12", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:13:15", "event": "ALERT: out-of-order step - yellow box removed before pink box."}
+{"timestamp": "2026-08-28 01:13:23", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:13:24", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:13:26", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 01:13:27", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-28 01:14:28", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:14:42", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:14:51", "event": "ALERT: out-of-order step - yellow box removed before pink box."}
+{"timestamp": "2026-08-28 01:14:59", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 01:15:01", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 01:15:05", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 01:15:06", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-28 23:34:49", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 23:34:54", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 23:34:54", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 23:34:56", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-28 23:35:41", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 23:35:49", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 23:36:18", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 23:36:24", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 23:36:26", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-28 23:36:35", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 23:36:37", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 23:36:43", "event": "ALERT: out-of-order step - yellow box removed before pink box."}
+{"timestamp": "2026-08-28 23:37:01", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 23:37:42", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-28 23:38:18", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 23:38:20", "event": "ALERT: out-of-order step - yellow box removed before pink box."}
+{"timestamp": "2026-08-28 23:38:28", "event": "Session reset by user."}
+{"timestamp": "2026-08-28 23:38:29", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-28 23:38:31", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-28 23:38:32", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
