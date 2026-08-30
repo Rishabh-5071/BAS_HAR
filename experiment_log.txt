@@ -65,3 +65,16 @@
 {"timestamp": "2026-08-28 23:38:29", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
 {"timestamp": "2026-08-28 23:38:31", "event": "Step 3 confirmed: pink box removed (correct order)."}
 {"timestamp": "2026-08-28 23:38:32", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-31 03:52:00", "event": "Session started. Waiting for outer box to open."}
+{"timestamp": "2026-08-31 03:52:01", "event": "Recording started: session_20260831_035200.mp4"}
+{"timestamp": "2026-08-31 03:52:12", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-31 03:52:14", "event": "Step 3 confirmed: pink box removed (correct order)."}
+{"timestamp": "2026-08-31 03:52:15", "event": "Step 4 confirmed: yellow box removed. Experiment sequence complete."}
+{"timestamp": "2026-08-31 03:52:18", "event": "Session reset by user."}
+{"timestamp": "2026-08-31 03:52:23", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-31 03:52:25", "event": "ALERT: out-of-order step - yellow box removed before pink box."}
+{"timestamp": "2026-08-31 03:52:29", "event": "Session reset by user."}
+{"timestamp": "2026-08-31 03:52:43", "event": "Step 2 confirmed: outer box opened, both boxes visible."}
+{"timestamp": "2026-08-31 03:52:44", "event": "ALERT: out-of-order step - yellow box removed before pink box."}
+{"timestamp": "2026-08-31 03:52:52", "event": "Session reset by user."}
+{"timestamp": "2026-08-31 03:53:26", "event": "Session ended. Recording saved to session_20260831_035200.mp4"}
